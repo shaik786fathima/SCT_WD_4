@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My To-Do App - Internship Project</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  
+  <div class="container">
+    <header class="header">
+      <h1>My To-Do App</h1>
+      <p class="subtitle">Stay organized, Stay productive 🚀</p>
+    </header>
+
+    <section class="create-list-section">
+      <input 
+        type="text" 
+        id="new-list-input" 
+        placeholder="Enter list name (e.g., Work, Personal, Shopping)"
+        class="input-field"
+      >
+      <button id="create-list-btn" class="btn-primary">Create List</button>
+    </section>
+
+    <div id="lists-container" class="lists-container"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
